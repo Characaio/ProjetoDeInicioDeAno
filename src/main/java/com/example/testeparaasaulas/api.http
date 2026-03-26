@@ -1,0 +1,7 @@
+PATCH http://localhost:8080/post/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJpaGxhc2hhIiwiaWF0IjoxNzc0MDI2NTA0LCJleHAiOjE3NzQxMTI5MDR9.E_qFi11xv9H1rydezh3uS_fG_d2pyulLBFJ8Mjei8UE6kurydZPfewx8WH5yf51m
+
+{
+  "title": "shuashuashua"
+}

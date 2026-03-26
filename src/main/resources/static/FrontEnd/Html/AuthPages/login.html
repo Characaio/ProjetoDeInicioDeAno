@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="../../Css/BasicStyle.css">
+    <script src="../../JavaScript/ApiConnect.js"></script>
+    <script src="../../JavaScript/HeaderHandler.js"></script>
+    <script>
+        function login(){
+            let emailVal = document.getElementById("email").value;
+            let senhaVal = document.getElementById("senha").value;
+
+            if (emailVal === ""){
+                alert("email vazio");
+                return;
+            }
+            if (senhaVal === ""){
+                alert("senha vazia");
+                return;
+            }
+
+            let data = {email: emailVal, senha: senhaVal};
+
+            logar_usuario(data);
+
+        }
+    </script>
+</head>
+<body>
+
+    <button onclick="mudar_de_pagina('register.html')">Ir para pagina de cadastro</button>
+    <br><br>
+    <label>Email: <input id="email" type="text"></label>
+    <br>
+    <label>Senha: <input id="senha" type="password"></label>
+    <br><br>
+    <button onclick="login()">Entrar</button>
+
+</body>
+</html>

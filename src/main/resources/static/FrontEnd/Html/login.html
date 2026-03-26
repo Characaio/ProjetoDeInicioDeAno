@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="../Css/BasicStyle.css">
+    <script src="../JavaScript/ApiConnect.js"></script>
+    <script>
+        function login(){
+            let emailVal = document.getElementById("email").value;
+            let passwordVal = document.getElementById("password").value;
+
+            if (emailVal === ""){
+                alert("email vazio");
+                return;
+            }
+            if (passwordVal === ""){
+                alert("senha vazia");
+                return;
+            }
+
+            let data = JSON.stringify({email: emailVal, password: passwordVal},null,2);
+
+            logar_usuario(data);
+
+        }
+    </script>
+</head>
+<body>
+    <div style="margin: auto ">
+
+        <button onclick="window.location.href = 'register.html'">Ir Para a Pagina de Cadastro</button><br><br>
+        <label>Email: <input id="email" type="text"></label><br>
+        <label>Senha: <input id="senha" type="password"></label><br>
+
+        <br>
+
+        <button onclick="login()">Entrar</button>
+    </div>
+</body>
+</html>

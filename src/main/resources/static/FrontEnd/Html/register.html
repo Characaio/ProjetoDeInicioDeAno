@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="../JavaScript/ApiConnect.js"></script>
+    <script>
+
+        function register(){
+            let nomeVal = document.getElementById("nome").value
+            let emailVal = document.getElementById("email").value
+            let senhaVal = document.getElementById("senha").value
+
+            let data = JSON.stringify({nome:nomeVal,email: emailVal, password: senhaVal},null,2)
+
+            cadastrar_usuario(data)
+        }
+    </script>
+
+</head>
+<body>
+    <button onclick="window.location.href = 'login.html'">Voltar Ao Login</button><br><br>
+
+    <label>Nome <input id="nome" input type="text"></label><br>
+    <label>Email <input id="email" type="text"></label><br>
+    <label>Senha <input id="senha" type="password"> </label><br>
+    <br>
+    <button onclick="register()">Fazer Cadastro</button>
+
+</body>
+</html>

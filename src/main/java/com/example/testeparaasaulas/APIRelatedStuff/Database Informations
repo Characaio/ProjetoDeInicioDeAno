@@ -1,0 +1,7 @@
+Connection = {
+    postgresql://ep-sparkling-lake-acuk1bgi-pooler.sa-east-1.aws.neon.tech:5432/neondb?sslmode=require&channel_binding=require
+    username=neondb_owner
+    password=npg_9fo5DedknUVT
+}
+
+Link = https://console.neon.tech/app/projects/proud-pond-29442460/branches/br-falling-truth-acl6k0b6/monitoring/metrics?endpointId=ep-sparkling-lake-acuk1bgi&range=p%3Ahour

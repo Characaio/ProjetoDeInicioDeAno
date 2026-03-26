@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pag Post</title>
+    <script src="../JavaScript/ApiConnect.js"></script>
+    <script src="../JavaScript/HeaderHandler.js"></script>
+    <script src="../JavaScript/PagPost.js"></script>
+    <link rel="stylesheet" href="../Css/BasicStyle.css">
+</head>
+<body>
+    <div id="header">
+
+    </div>
+    <div>
+        <h1>Explicação Da Pagina</h1>
+        <p>Essa pagina serve para fazer requisões de POST para a API, preencha os campos e envie</p>
+        <p><b>ARQUIVOS GRANDES PODEM DAR ERRO, PREFIRA ARQUIVOS PEQUENOS</b></p>
+        <hr>
+    </div>
+
+    <div>
+        <form id="formPost">
+            <label for="titulo">Titulo: <input id="titulo" type="text"></label><br><br>
+            <label for="criador">Criador: <input id="criador" type="text"></label><br><br>
+            <label for="conteudo">Conteudo: <input id="conteudo" type="text"></label><br><br>
+            <fieldset>
+                <legend>Tags</legend>
+                <label><input type="checkbox" name="tags" value="Lindo"> Lindo</label>
+                <label><input type="checkbox" name="tags" value="Foda"> Foda</label>
+                <label><input type="checkbox" name="tags" value="Cadencioso"> Cadencioso</label>
+                <br><br>
+            </fieldset>
+            <Label for="imagens">Imagens: <br><br> </Label><input id="imagens" type="file" multiple="multiple"> <br>
+
+            <br>
+            <button type="submit">Enviar</button> <span id="resultado"> </span>
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+package com.example.testeparaasaulas.APIRelatedStuff.Beans;
+
+import com.example.testeparaasaulas.APIRelatedStuff.Security.JWTService;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
+
+@Configuration
+public class BeanConfigurator {
+    @Bean
+    public PasswordEncoder passwordEncoder(){
+        return new BCryptPasswordEncoder();
+    }
+
+}

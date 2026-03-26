@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="../../JavaScript/ApiConnect.js"></script>
+    <script src="../../JavaScript/HeaderHandler.js"></script>
+    <script>
+        function registrar(){
+            let nomeVal = document.getElementById("nome").value;
+            let emailVal = document.getElementById("email").value;
+            let senhaVal = document.getElementById("senha").value;
+
+            if (nomeVal === ""){
+                alert("Nome vazio");
+                return;
+            }
+            if (emailVal === ""){
+                alert("Email vazio");
+                return;
+            }
+            if (senhaVal === ""){
+                alert("Senha vazio");
+                return;
+            }
+
+            let data = {
+                nome: nomeVal,
+                email: emailVal,
+                senha: senhaVal,
+            }
+            cadastrar_usuario(data);
+        }
+    </script>
+</head>
+<body>
+    <button onclick="mudar_de_pagina('login.html')"> Ir para pagina de Login</button>
+    <br><br>
+    <label>Nome <input id="nome" type="text"></label>
+    <br>
+    <label>Email <input id="email" type="text"></label>
+    <br>
+    <label>Senha <input id="senha" type="text"></label>
+    <br><br>
+    <button onclick="registrar()">Registrar</button>
+
+</body>
+</html>
